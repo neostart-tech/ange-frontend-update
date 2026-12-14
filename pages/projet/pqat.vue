@@ -11,7 +11,7 @@
       :page-title="pageData.title"
       :page-description="pageData.description"
       :breadcrumbs="breadcrumbs" 
-      :show-download-section="true"
+      :show-download-section="false"
   download-button-text="Téléchargez le bulletin d'information du PQAT"
   :download-document-url="pageData.downloadUrl"
       
